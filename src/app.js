@@ -23,7 +23,9 @@ const allowedOrigins = [
   "http://localhost:3000",
   "http://localhost:3001",
   process.env.FRONTEND_URL,
-  "https://artwork-ecommerce-platform-frontend.vercel.app"
+  "https://artwork-ecommerce-platform-frontend.vercel.app",
+  "https://bristiii.buildnrun.online",
+  "http://bristiii.buildnrun.online"
 ].filter(Boolean);
 
 app.use(cors({

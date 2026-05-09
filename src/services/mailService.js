@@ -101,7 +101,7 @@ const sendResetPasswordEmail = async (userEmail, resetToken) => {
 // ─── 2. Welcome Email — Warm, Celebratory, Collector Focused ─────────────────
 const sendWelcomeEmail = async (userEmail, userName) => {
   try {
-    const frontendUrl = process.env.FRONTEND_URL || "https://bristiii-web.vercel.app";
+    const frontendUrl = process.env.FRONTEND_URL || "https://bristiii.buildnrun.online";
     const content = `
       <div style="text-align:center;padding:8px 0 32px;">
         <div style="font-size:40px;margin-bottom:16px;">🎨</div>
@@ -157,7 +157,7 @@ const sendWelcomeEmail = async (userEmail, userName) => {
 // ─── 3. Order Confirmation Email — Premium, Invoice-Focused ──────────────────
 const sendOrderConfirmationEmail = async (order, userEmail) => {
   try {
-    const frontendUrl = process.env.FRONTEND_URL || "https://bristiii-web.vercel.app";
+    const frontendUrl = process.env.FRONTEND_URL || "https://bristiii.buildnrun.online";
 
     const itemRows = (order.orderItems || []).map(item => `
       <tr>
